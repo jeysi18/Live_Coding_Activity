@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live coding activity</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <h1 id="mainHeading">Javascript coding</h1>
+    <button class= "mainHeading-button" onclick = "changeBackgroundColor()">Change Background Color</button>
+
+    <br><br>
+    <h2>Form Validation</h2>
+    <form onsubmit="return validateForm();">
+
+    <br>
+        <label for="name">Name: </label>
+        <input type="text" id="name" placeholder="Enter your name">
+        <br> <br>
+        <label for="email">Email: </label>
+        <input type="text" id="email" placeholder="Enter your email">
+        <br> <br>
+        
+        <button type="submit">Submit</button>
+    </form>
+    <p id="errorMessage" style="color:darkorchid"></p>
+
+    <script src="./js/index.js"></script>
+    </body>
+
+    <footer>
+        <p>&copy; jehan carla incoy</p>
+    </footer>
+</html>
